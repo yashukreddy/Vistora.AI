@@ -1,0 +1,2 @@
+Video Walk through: https://drive.google.com/file/d/16tglLreAsLJXf51RTz5Fdscgb-zowYo8/view?usp=sharing 
+Dashboard link: https://app.snowflake.com/xjylbys/jy74292/#/bank_churn_prediction-dOj3JdmRL 
